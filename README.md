@@ -1,16 +1,39 @@
-## Hi there 👋
+## Hi, I'm Yamini Ale 👋
 
-<!--
-**2y0a0m1/2y0a0m1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Data Analytics with AI
 
-Here are some ideas to get you started:
+I'm a B.Com graduate currently pursuing Data Analytics with AI at PW Skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in transforming raw data into meaningful insights and understanding how data can support better business decisions.
+
+## 🛠️ Skills & Tools
+
+- **Data Analysis:** Microsoft Excel, SQL
+- **Business Intelligence:** Power BI, Tableau
+- **Programming:** Python
+- **Analytics:** Statistics, Data Cleaning, Data Visualization
+- **AI:** Exploring AI applications in Data Analytics
+
+## 📚 Currently Learning
+
+- Advanced SQL
+- Python for Data Analytics
+- Power BI and DAX
+- Statistics and Exploratory Data Analysis
+- AI-assisted Data Analytics
+
+## 📂 My Projects
+
+I'm currently developing my practical skills and will showcase my completed projects here.
+
+## 🎯 Career Interests
+
+- Data Analytics
+- Business Intelligence
+- AI-powered Analytics
+
+## 🤝 Let's Connect
+
+- LinkedIn: https://www.linkedin.com/in/yamini-ale-5149581ab/
+
+Always learning, building and exploring new ways to work with data!
